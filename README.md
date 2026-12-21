@@ -8,14 +8,6 @@
 
 <br/>
 
-## The city never sleeps
-
-<div align="center">
-<picture>
-  <img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution skyline" width="100%"/>
-</picture>
-</div>
-
 ## Stack
 
 <div align="center">
