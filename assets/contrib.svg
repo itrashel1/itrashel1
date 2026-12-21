@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5ef2ff"/><stop offset=".5" stop-color="#b693ff"/><stop offset="1" stop-color="#ff5fa8"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0620"/><stop offset="1" stop-color="#1b0b3d"/></linearGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="9"/></filter>
+<style>.n{font:900 84px 'Segoe UI',Helvetica,Arial,sans-serif}.l{font:600 15px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:3px;fill:#d9ccff}.s{font:500 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8f84b8}
+.pulse{animation:p 3s ease-in-out infinite}@keyframes p{0%,100%{opacity:.35}50%{opacity:.8}}.bd{stroke-dasharray:2600;animation:d 6s linear infinite}@keyframes d{from{stroke-dashoffset:2600}to{stroke-dashoffset:0}}</style></defs>
+<rect width="1000" height="170" rx="16" fill="url(#bg)"/>
+<text class="n pulse" x="500" y="112" text-anchor="middle" fill="url(#g)" filter="url(#gl)">1,324</text>
+<text class="n" x="500" y="112" text-anchor="middle" fill="url(#g)">1,324</text>
+<text class="l" x="500" y="38" text-anchor="middle">TOTAL CONTRIBUTIONS</text>
+<text class="s" x="500" y="146" text-anchor="middle">1,319 in the last year  |  public + private  |  since 2019</text>
+<rect x="2" y="2" width="996" height="166" rx="15" fill="none" stroke="url(#g)" stroke-width="2" class="bd" opacity=".9"/></svg>

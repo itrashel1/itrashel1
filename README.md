@@ -4,6 +4,10 @@
 
 <a href="https://github.com/itrashel1/itrashel1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=5EF2FF&center=true&vCenter=true&width=700&lines=I+build+online+stores+that+sell;Next.js+%7C+PHP+%7C+OpenCart+%7C+Node;AI+automation+for+real+businesses;700%2B+projects+shipped+worldwide" alt="typing"/></a>
 
+<br/>
+
+<img src="assets/contrib.svg" alt="Total contributions" width="100%"/>
+
 </div>
 
 <br/>
@@ -31,9 +35,7 @@
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=itrashel1&show_icons=true&hide_border=true&bg_color=0b0620&title_color=5ef2ff&icon_color=ff5fa8&text_color=d9ccff&ring_color=b693ff" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itrashel1&layout=compact&hide_border=true&bg_color=0b0620&title_color=5ef2ff&text_color=d9ccff" alt="languages"/>
-
-<img src="https://streak-stats.demolab.com?user=itrashel1&hide_border=true&background=0b0620&ring=ff5fa8&fire=ffd98a&currStreakLabel=5ef2ff&sideLabels=b693ff&currStreakNum=ffffff&sideNums=ffffff&dates=8f84b8" alt="streak"/>
+<img height="150" src="assets/languages.svg" alt="languages"/>
 
 </div>
 
