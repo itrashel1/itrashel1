@@ -34,7 +34,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=itrashel1&show_icons=true&hide_border=true&bg_color=0b0620&title_color=5ef2ff&icon_color=ff5fa8&text_color=d9ccff&ring_color=b693ff" alt="stats"/>
+<img height="150" src="assets/stats.svg" alt="activity"/>
 <img height="150" src="assets/languages.svg" alt="languages"/>
 
 </div>

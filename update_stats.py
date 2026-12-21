@@ -63,3 +63,13 @@ h=f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox=
 <text class="s" x="500" y="146" text-anchor="middle">{fmt(ly)} in the last year  |  public + private  |  since 2019</text>
 <rect x="2" y="2" width="996" height="166" rx="15" fill="none" stroke="url(#g)" stroke-width="2" class="bd" opacity=".9"/></svg>'''
 open("assets/contrib.svg","w").write(h)
+# stats card (public + private, self-hosted, no external service)
+cc=gql('{user(login:"%s"){createdAt contributionsCollection{totalCommitContributions totalPullRequestContributions restrictedContributionsCount}}}'%USER)["user"]
+st=[("Repositories",len(repos)),("Commits (last year)",cc["contributionsCollection"]["totalCommitContributions"]+cc["contributionsCollection"]["restrictedContributionsCount"]),("Team members","15+"),("Years building",datetime.datetime.now().year-int(cc["createdAt"][:4]))]
+o=[f'<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150"><rect width="420" height="150" rx="10" fill="#0b0620" stroke="#2a1f55"/><text x="24" y="36" style="{F};font-weight:700;font-size:18px" fill="#5ef2ff">Activity</text><text x="396" y="36" text-anchor="end" style="{F};font-size:11px" fill="#8f84b8">public + private</text>']
+for i,(k,v) in enumerate(st):
+    cx=24+(i%2)*190;cy=78+(i//2)*40
+    o.append(f'<text x="{cx}" y="{cy}" style="{F};font-weight:800;font-size:24px" fill="#fff">{v if isinstance(v,str) else format(v,",")}</text><text x="{cx}" y="{cy+16}" style="{F};font-size:12px" fill="#b693ff">{k}</text>')
+o.append('</svg>')
+open("assets/stats.svg","w").write("".join(o))
+print(st)
