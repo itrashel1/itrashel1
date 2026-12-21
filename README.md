@@ -51,7 +51,6 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/rashelsheikh.com-0b0620?style=for-the-badge&logo=googlechrome&logoColor=5ef2ff)](https://rashelsheikh.com)
-[![Fiverr](https://img.shields.io/badge/Fiverr-0b0620?style=for-the-badge&logo=fiverr&logoColor=1dbf73)](https://www.fiverr.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt=""/>
 
